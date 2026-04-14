@@ -1,0 +1,127 @@
+2026-04-15 00:02:37 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:02:37 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:02:37 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:02:37 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:02:37 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:02:37 | DEBUG    | client | Response 200: {}
+2026-04-15 00:02:37 | INFO     | client | Ping successful
+2026-04-15 00:02:37 | INFO     | orders | Placing STOP_MARKET order — symbol=BTCUSDT side=SELL qty=0.01 stopPrice=60000.0
+2026-04-15 00:02:37 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 60000.0, 'timestamp': 1776191557965}
+2026-04-15 00:02:38 | DEBUG    | client | Response 400: {"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-15 00:02:38 | ERROR    | client | API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15 00:02:38 | ERROR    | orders | Failed to place STOP_MARKET order: API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15 00:03:16 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:03:16 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:03:16 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:03:16 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:03:16 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:03:16 | DEBUG    | client | Response 200: {}
+2026-04-15 00:03:16 | INFO     | client | Ping successful
+2026-04-15 00:03:16 | INFO     | orders | Placing STOP order — symbol=BTCUSDT side=SELL qty=0.01 price=59950.0 stopPrice=60000.0 tif=GTC
+2026-04-15 00:03:16 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59950.0, 'stopPrice': 60000.0, 'timeInForce': 'GTC', 'timestamp': 1776191596734}
+2026-04-15 00:03:16 | DEBUG    | client | Response 400: {"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-15 00:03:16 | ERROR    | client | API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15 00:03:16 | ERROR    | orders | Failed to place STOP order: API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15 00:07:59 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:07:59 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:07:59 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:07:59 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:07:59 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:08:00 | DEBUG    | client | Response 200: {}
+2026-04-15 00:08:00 | INFO     | client | Ping successful
+2026-04-15 00:08:00 | INFO     | orders | Placing LIMIT order — symbol=BTCUSDT side=SELL qty=0.01 price=65000.0 tif=GTC
+2026-04-15 00:08:00 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1776191880109}
+2026-04-15 00:08:00 | DEBUG    | client | Response 400: {"code":-4024,"msg":"Limit price can't be lower than 70516.32."}
+2026-04-15 00:08:00 | ERROR    | client | API error -4024: Limit price can't be lower than 70516.32.
+2026-04-15 00:08:00 | ERROR    | orders | Failed to place LIMIT order: API error -4024: Limit price can't be lower than 70516.32.
+2026-04-15 00:09:18 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:09:18 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:09:18 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:09:18 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:09:18 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:09:20 | DEBUG    | client | Response 200: {}
+2026-04-15 00:09:20 | INFO     | client | Ping successful
+2026-04-15 00:09:20 | INFO     | orders | Placing LIMIT order — symbol=BTCUSDT side=SELL qty=0.01 price=71000.0 tif=GTC
+2026-04-15 00:09:20 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 71000.0, 'timeInForce': 'GTC', 'timestamp': 1776191960600}
+2026-04-15 00:09:20 | DEBUG    | client | Response 200: {"orderId":13035308224,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"clfX2eZve3a53m7hsMc7tt","price":"71000.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-04-15 00:09:20 | INFO     | orders | === LIMIT ORDER PLACED ===
+2026-04-15 00:09:20 | INFO     | orders |   orderId     : 13035308224
+2026-04-15 00:09:20 | INFO     | orders |   symbol      : BTCUSDT
+2026-04-15 00:09:20 | INFO     | orders |   side        : SELL
+2026-04-15 00:09:20 | INFO     | orders |   type        : LIMIT
+2026-04-15 00:09:20 | INFO     | orders |   origQty     : 0.0100
+2026-04-15 00:09:20 | INFO     | orders |   executedQty : 0.0000
+2026-04-15 00:09:20 | INFO     | orders |   avgPrice    : 0.00
+2026-04-15 00:09:20 | INFO     | orders |   status      : NEW
+2026-04-15 00:09:20 | DEBUG    | orders | Full response: {'orderId': 13035308224, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'clfX2eZve3a53m7hsMc7tt', 'price': '71000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776191959951}
+2026-04-15 00:11:00 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:11:00 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:11:00 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:11:00 | ERROR    | cli | Missing API credentials — aborting.
+2026-04-15 00:12:36 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:36 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:36 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:36 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:12:36 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:12:37 | DEBUG    | client | Response 200: {}
+2026-04-15 00:12:37 | INFO     | client | Ping successful
+2026-04-15 00:12:37 | INFO     | orders | Placing LIMIT order — symbol=BTCUSDT side=SELL qty=0.01 price=71000.0 tif=GTC
+2026-04-15 00:12:37 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 71000.0, 'timeInForce': 'GTC', 'timestamp': 1776192157651}
+2026-04-15 00:12:37 | DEBUG    | client | Response 200: {"orderId":13035313495,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"DzRRti5rJObyHPencpwFX4","price":"71000.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-04-15 00:12:37 | INFO     | orders | === LIMIT ORDER PLACED ===
+2026-04-15 00:12:37 | INFO     | orders |   orderId     : 13035313495
+2026-04-15 00:12:37 | INFO     | orders |   symbol      : BTCUSDT
+2026-04-15 00:12:37 | INFO     | orders |   side        : SELL
+2026-04-15 00:12:37 | INFO     | orders |   type        : LIMIT
+2026-04-15 00:12:37 | INFO     | orders |   origQty     : 0.0100
+2026-04-15 00:12:37 | INFO     | orders |   executedQty : 0.0000
+2026-04-15 00:12:37 | INFO     | orders |   avgPrice    : 0.00
+2026-04-15 00:12:37 | INFO     | orders |   status      : NEW
+2026-04-15 00:12:37 | DEBUG    | orders | Full response: {'orderId': 13035313495, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'DzRRti5rJObyHPencpwFX4', 'price': '71000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776192156971}
+2026-04-15 00:12:43 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:43 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:43 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:43 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:12:43 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:12:44 | DEBUG    | client | Response 200: {}
+2026-04-15 00:12:44 | INFO     | client | Ping successful
+2026-04-15 00:12:44 | INFO     | orders | Placing LIMIT order — symbol=BTCUSDT side=SELL qty=0.01 price=65000.0 tif=GTC
+2026-04-15 00:12:44 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1776192164541}
+2026-04-15 00:12:44 | DEBUG    | client | Response 400: {"code":-4024,"msg":"Limit price can't be lower than 70476.55."}
+2026-04-15 00:12:44 | ERROR    | client | API error -4024: Limit price can't be lower than 70476.55.
+2026-04-15 00:12:44 | ERROR    | orders | Failed to place LIMIT order: API error -4024: Limit price can't be lower than 70476.55.
+2026-04-15 00:12:52 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:52 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:52 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:52 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:12:52 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:12:53 | DEBUG    | client | Response 200: {}
+2026-04-15 00:12:53 | INFO     | client | Ping successful
+2026-04-15 00:12:53 | INFO     | orders | Placing STOP order — symbol=BTCUSDT side=SELL qty=0.01 price=59950.0 stopPrice=60000.0 tif=GTC
+2026-04-15 00:12:53 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59950.0, 'stopPrice': 60000.0, 'timeInForce': 'GTC', 'timestamp': 1776192173185}
+2026-04-15 00:12:53 | DEBUG    | client | Response 400: {"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-15 00:12:53 | ERROR    | client | API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15 00:12:53 | ERROR    | orders | Failed to place STOP order: API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-15 00:12:58 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:58 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:58 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:12:58 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-15 00:12:58 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-15 00:12:59 | DEBUG    | client | Response 200: {}
+2026-04-15 00:12:59 | INFO     | client | Ping successful
+2026-04-15 00:12:59 | INFO     | orders | Placing MARKET order — symbol=BTCUSDT side=BUY qty=0.01
+2026-04-15 00:12:59 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776192179070}
+2026-04-15 00:12:59 | DEBUG    | client | Response 200: {"orderId":13035315322,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"0bhbe8ThLphUsttxbkTMIR","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-15 00:12:59 | INFO     | orders | === MARKET ORDER PLACED ===
+2026-04-15 00:12:59 | INFO     | orders |   orderId     : 13035315322
+2026-04-15 00:12:59 | INFO     | orders |   symbol      : BTCUSDT
+2026-04-15 00:12:59 | INFO     | orders |   side        : BUY
+2026-04-15 00:12:59 | INFO     | orders |   type        : MARKET
+2026-04-15 00:12:59 | INFO     | orders |   origQty     : 0.0100
+2026-04-15 00:12:59 | INFO     | orders |   executedQty : 0.0000
+2026-04-15 00:12:59 | INFO     | orders |   avgPrice    : 0.00
+2026-04-15 00:12:59 | INFO     | orders |   status      : NEW
+2026-04-15 00:12:59 | DEBUG    | orders | Full response: {'orderId': 13035315322, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '0bhbe8ThLphUsttxbkTMIR', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776192178391}
+2026-04-15 00:17:56 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:17:56 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260415.log
+2026-04-15 00:17:56 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260415.log

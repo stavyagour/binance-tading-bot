@@ -1,0 +1,63 @@
+2026-04-14 23:43:29 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:43:29 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:43:29 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:43:29 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-14 23:43:29 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-14 23:43:40 | ERROR    | client | Network error on GET https://testnet.binancefuture.com/fapi/v1/ping: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=10)
+2026-04-14 23:43:40 | ERROR    | cli | Testnet ping failed.
+2026-04-14 23:45:50 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:45:50 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:45:50 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:45:50 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-14 23:45:50 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-14 23:45:50 | DEBUG    | client | Response 200: {}
+2026-04-14 23:45:50 | INFO     | client | Ping successful
+2026-04-14 23:45:50 | INFO     | orders | Placing MARKET order — symbol=BTCUSDT side=BUY qty=0.01
+2026-04-14 23:45:50 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776190550882}
+2026-04-14 23:45:51 | DEBUG    | client | Response 200: {"orderId":13035270513,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"IaBrr1nvbMPVUb90jFyYvl","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-14 23:45:51 | INFO     | orders | === MARKET ORDER PLACED ===
+2026-04-14 23:45:51 | INFO     | orders |   orderId     : 13035270513
+2026-04-14 23:45:51 | INFO     | orders |   symbol      : BTCUSDT
+2026-04-14 23:45:51 | INFO     | orders |   side        : BUY
+2026-04-14 23:45:51 | INFO     | orders |   type        : MARKET
+2026-04-14 23:45:51 | INFO     | orders |   origQty     : 0.0100
+2026-04-14 23:45:51 | INFO     | orders |   executedQty : 0.0000
+2026-04-14 23:45:51 | INFO     | orders |   avgPrice    : 0.00
+2026-04-14 23:45:51 | INFO     | orders |   status      : NEW
+2026-04-14 23:45:51 | DEBUG    | orders | Full response: {'orderId': 13035270513, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'IaBrr1nvbMPVUb90jFyYvl', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776190550213}
+2026-04-14 23:46:31 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:46:31 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:46:31 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:46:31 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-14 23:46:31 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-14 23:46:32 | DEBUG    | client | Response 200: {}
+2026-04-14 23:46:32 | INFO     | client | Ping successful
+2026-04-14 23:46:32 | INFO     | orders | Placing LIMIT order — symbol=ETHUSDT side=SELL qty=0.1 price=3200.0 tif=GTC
+2026-04-14 23:46:32 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 3200.0, 'timeInForce': 'GTC', 'timestamp': 1776190592029}
+2026-04-14 23:46:32 | DEBUG    | client | Response 200: {"orderId":8643869410,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"OVB6Z0HpnE8K79oPJsZL02","price":"3200.00","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi
+2026-04-14 23:46:32 | INFO     | orders | === LIMIT ORDER PLACED ===
+2026-04-14 23:46:32 | INFO     | orders |   orderId     : 8643869410
+2026-04-14 23:46:32 | INFO     | orders |   symbol      : ETHUSDT
+2026-04-14 23:46:32 | INFO     | orders |   side        : SELL
+2026-04-14 23:46:32 | INFO     | orders |   type        : LIMIT
+2026-04-14 23:46:32 | INFO     | orders |   origQty     : 0.100
+2026-04-14 23:46:32 | INFO     | orders |   executedQty : 0.000
+2026-04-14 23:46:32 | INFO     | orders |   avgPrice    : 0.00
+2026-04-14 23:46:32 | INFO     | orders |   status      : NEW
+2026-04-14 23:46:32 | DEBUG    | orders | Full response: {'orderId': 8643869410, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'OVB6Z0HpnE8K79oPJsZL02', 'price': '3200.00', 'avgPrice': '0.00', 'origQty': '0.100', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776190591382}
+2026-04-14 23:46:46 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:46:46 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:46:46 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:46:46 | ERROR    | cli | Validation failed: --price is required for STOP_MARKET orders.
+2026-04-14 23:48:19 | INFO     | client | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:48:19 | INFO     | orders | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:48:19 | INFO     | cli | Logger initialised — log file: logs\trading_bot_20260414.log
+2026-04-14 23:48:19 | DEBUG    | client | BinanceClient created — base_url=https://testnet.binancefuture.com
+2026-04-14 23:48:19 | DEBUG    | client | GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-04-14 23:48:20 | DEBUG    | client | Response 200: {}
+2026-04-14 23:48:20 | INFO     | client | Ping successful
+2026-04-14 23:48:20 | INFO     | orders | Placing STOP_MARKET order — symbol=BTCUSDT side=SELL qty=0.01 stopPrice=60000.0
+2026-04-14 23:48:20 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 60000.0, 'timestamp': 1776190700834}
+2026-04-14 23:48:21 | DEBUG    | client | Response 400: {"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-04-14 23:48:21 | ERROR    | client | API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-04-14 23:48:21 | ERROR    | orders | Failed to place STOP_MARKET order: API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
